@@ -49,13 +49,19 @@
 
 ## 📸 執行截圖
 
-*(請將實際執行畫面截圖放入專案中的 `screenshots/` 資料夾，並於下方對應顯示)*
+### 1. 文件邊緣偵測與透視校正（自動鎖定 / 手動四邊形拖曳）
+![文件邊緣偵測與透視校正](screenshots/feature1_perspective.png)
 
-### 1. 主介面與透視校正 / 光影增強對照
-![主介面與透視校正](screenshots/demo_main.png)
+### 2. 光影補償與掃描增強（CLAHE 均勻補光 / 黑白二值化）
+![光影補償與掃描增強](screenshots/feature2_enhance.png)
 
-### 2. 手動四邊形拖曳與區域污漬修復準星操作
-![手動拖曳與修復準星](screenshots/demo_interactive.png)
+### 3. 敏感個資偵測與隱私遮蔽（人臉與文字去識別化）
+![敏感個資偵測與隱私遮蔽](screenshots/feature3_privacy.png)
 
-### 3. 敏感個資去識別化與 HSV 螢光筆重點萃取結果
-![隱私遮蔽與螢光筆萃取](screenshots/demo_redaction.png)[cite: 22]
+### 4. HSV 螢光筆重點萃取（重點標記凸顯）
+![HSV 螢光筆重點萃取](screenshots/feature4_highlight.png)
+
+### 5. 指定區域污漬 / 浮水印修復（雙向拖曳修復準星）
+![指定區域污漬與浮水印修復-1](screenshots/feature5_inpaint-1.png)
+
+![指定區域污漬與浮水印修復-2](screenshots/feature5_inpaint-2.png)
