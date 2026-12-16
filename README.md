@@ -1,6 +1,6 @@
 # 📄 智慧文件與隱私去識別化工作站 (Smart Document & Privacy Redaction Workstation)
 
-🔗 **執行 URL (Live Demo)**：`https://你的實際網址.streamlit.app` *(請替換為 Streamlit Cloud 生成的公開網址)*
+🔗 **執行 URL (Live Demo)**：[`https://你的實際網址.streamlit.app` *(請替換為 Streamlit Cloud 生成的公開網址)*](https://smart-doc-redactor-wdgswbedxwtqkxdjykupsq.streamlit.app/)
 
 基於 **Python**、**Streamlit** 與 **OpenCV** 開發的互動式文件影像處理系統，整合客製化 HTML5 雙向拖曳畫布元件，提供從文件透視拉正、光影掃描增強、螢光筆萃取、污漬修復到敏感個資去識別化的一站式處理流程[cite: 22]。
 
