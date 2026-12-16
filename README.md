@@ -43,7 +43,7 @@
 * **程式語言**：Python 3
 * **網頁介面與雙向元件**：Streamlit、`streamlit.components.v1`、HTML5 Canvas、JavaScript
 * **影像處理與電腦視覺**：OpenCV (`opencv-python-headless`)、NumPy、Pillow (PIL)
-* **版本控制與雲端部署**：Git / GitHub、Streamlit Community Cloud[cite: 22]
+* **版本控制與雲端部署**：Git / GitHub、Streamlit Community Cloud
 
 ---
 
